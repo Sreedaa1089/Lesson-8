@@ -1,0 +1,31 @@
+body{background-color:beige;}
+
+.main-heading
+{
+    color:green;
+    text-shadow: 5px -5px red
+}
+
+.tagline
+{
+    color: pink;
+    font-style: italic
+}
+
+.powers
+{
+    color:mediumaquamarine;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+.weaknesses
+{
+    color:maroon;
+    font-family:'Times New Roman', Times, serif
+}
+
+.HERO
+{
+    color:chocolate;
+    transform:rotate(45deg);
+}
